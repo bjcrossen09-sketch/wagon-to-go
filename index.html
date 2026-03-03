@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wagon To Go</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #1f2933;
+        }
+        header {
+            background-color: #1e293b;
+            color: white;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .logo-container img {
+            height: 60px;
+            background: white;
+            padding: 5px;
+            border-radius: 10px;
+        }
+        .hero {
+            background: linear-gradient(to right, #334155, #475569);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        .button {
+            background-color: #ffffff;
+n            color: #1e293b;
+            padding: 15px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .menu-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        footer {
+            background-color: #1e293b;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        @media (max-width: 600px) {
+            .hero h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <img src="logo.png" alt="Wagon To Go Logo">
+        <div>
+            <h1>Wagon To Go</h1>
+            <p>Snel. Vers. Voor onderweg.</p>
+        </div>
+    </div>
+    <div>
+        Station Kiosk | Dagelijks 05:30 - 22:00
+    </div>
+</header>
+
+<section class="hero">
+    <h2>Jouw snelle koffiestop op het station</h2>
+    <p>Verse koffie en warme sauzenbroodjes – perfect voor onderweg.</p>
+    <a href="#menu" class="button">Bekijk ons assortiment</a>
+</section>
+
+<section class="section" id="menu">
+    <h2 style="text-align:center;">Ons Assortiment</h2>
+    <div class="menu-items">
+        <div class="card">
+            <h3>☕ Verse Koffie</h3>
+            <p>Espresso, koffie en cappuccino van verse bonen.</p>
+        </div>
+        <div class="card">
+            <h3>🥐 Sauzenbroodjes</h3>
+            <p>Warm, knapperig en perfect voor onderweg.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="text-align:center;">
+    <h2>Kom langs bij Wagon To Go</h2>
+    <p>Gevestigd in de stationshal – ideaal voor forenzen en reizigers.</p>
+</section>
+
+<footer>
+    © 2026 Wagon To Go – Alle rechten voorbehouden.
+</footer>
+
+</body>
+</html>
